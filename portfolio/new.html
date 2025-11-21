@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="new.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg" style="background-color: orange;">
+      <div class="container-fluid">
+        <a class="navbar-brand text-white" href="#">Website</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse nav justify-content-center"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item mx-3">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="#cc">Countries</a>
+            </li>
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="#course">Courses</a>
+            </li>
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <p class="text-start fs-2 p-3" id="home">Welcome</p>
+    <div
+      class="d-flex flex-row justify-content-around align-items-center border border-danger"
+    >
+      <div class="p-5">
+        <img
+          src="./study.jpg"
+          class="img-fluid w-75 rounded mx-left d-block border border-danger"
+          alt="..."
+        />
+      </div>
+      <div class="p-5">
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio
+          officia temporibus dolorem. Quaerat rem suscipit in veniam,
+          perspiciatis magni! Totam facere eius quia quod aliquid id, pariatur
+          magnam beatae rem. Lorem ipsum dolor sit amet consectetur adipisicing
+          elit. Fuga iste excepturi distinctio perferendis reprehenderit
+          obcaecati! Odio quasi, adipisci expedita quos ullam modi doloribus
+          harum, sint totam ipsa corrupti qui assumenda.
+        </p>
+      </div>
+    </div>
+
+    <div class="container mt-5">
+      <div class="row g-4">
+        <!-- Video 1 -->
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+            <iframe src="./20231007_124840.mp4" allowfullscreen></iframe>
+          </div>
+          <h5 class="mt-2 text-center">Video 1</h5>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+            <iframe src="./20231007_124840.mp4" allowfullscreen></iframe>
+          </div>
+          <h5 class="mt-2 text-center">Video 2</h5>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+            <iframe src="./20231007_124840.mp4" allowfullscreen></iframe>
+          </div>
+          <h5 class="mt-2 text-center">Video 3</h5>
+        </div>
+
+        <!-- Video 4 -->
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+            <iframe src="./20231007_124840.mp4" allowfullscreen></iframe>
+          </div>
+          <h5 class="mt-2 text-center">Video 4</h5>
+        </div>
+
+        <!-- Video 5 -->
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+            <iframe src="./20231007_124840.mp4" allowfullscreen></iframe>
+          </div>
+          <h5 class="mt-2 text-center">Video 5</h5>
+        </div>
+
+        <!-- Video 6 -->
+        <div class="col-md-4">
+          <div class="ratio ratio-16x9">
+            <iframe src="./20231007_124840.mp4" allowfullscreen></iframe>
+          </div>
+          <h5 class="mt-2 text-center">Video 6</h5>
+        </div>
+      </div>
+    </div>
+    <p class="text-start fs-2 p-3" id="about">About</p>
+
+    <div
+      class="d-flex flex-row justify-content-around align-items-center border border-danger"
+    >
+      <div class="p-5">
+        <img
+          src="./study2.jpg"
+          class="img-fluid w-75 rounded mx-left d-block border border-danger"
+          alt="..."
+        />
+      </div>
+      <div class="p-5">
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio
+          officia temporibus dolorem. Quaerat rem suscipit in veniam,
+          perspiciatis magni! Totam facere eius quia quod aliquid id, pariatur
+          magnam beatae rem. Lorem ipsum dolor sit amet consectetur adipisicing
+          elit. Fuga iste excepturi distinctio perferendis reprehenderit
+          obcaecati! Odio quasi, adipisci expedita quos ullam modi doloribus
+          harum, sint totam ipsa corrupti qui assumenda.
+        </p>
+      </div>
+    </div>
+
+    <p class="text-start fs-2 p-4 ">Services</p>
+
+    <div class="d-flex flex-row justify-content-center">
+      <div class="card border border-info m-5" style="width: 20rem">
+        <img src="./study3.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title 1</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the
+            bulk of the card’s content.
+          </p>
+          <a href="#" class="btn btn-info  d-flex justify-content-center"
+            >Go somewhere</a
+          >
+        </div>
+      </div>
+      <div class="card border border-info m-5" style="width: 20rem">
+        <img src="./study3.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title 2</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the
+            bulk of the card’s content.
+          </p>
+          <a href="#" class="btn btn-info d-flex justify-content-center"
+            >Go somewhere</a
+          >
+        </div>
+      </div>
+      <div class="card border border-info m-5" style="width: 20rem">
+        <img src="./study3.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title 3</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the
+            bulk of the card’s content.
+          </p>
+          <a href="#" class="btn btn-info d-flex justify-content-center"
+            >Go somewhere</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex flex-row justify-content-center">
+      <div class="card border border-info m-5" style="width: 20rem">
+        <img src="./study3.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title 4</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the
+            bulk of the card’s content.
+          </p>
+          <a href="#" class="btn btn-info d-flex justify-content-center"
+            >Go somewhere</a
+          >
+        </div>
+      </div>
+      <div class="card border border-info m-5" style="width: 20rem">
+        <img src="./study3.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title 5</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the
+            bulk of the card’s content.
+          </p>
+          <a href="#" class="btn btn-info d-flex justify-content-center"
+            >Go somewhere</a
+          >
+        </div>
+      </div>
+      <div class="card border border-info m-5" style="width: 20rem">
+        <img src="./study3.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Card title 6</h5>
+          <p class="card-text">
+            Some quick example text to build on the card title and make up the
+            bulk of the card’s content.
+          </p>
+          <a href="#" class="btn btn-info d-flex justify-content-center"
+            >Go somewhere</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <p class="text-start fs-2 p-3" id="cc">Countries</p>
+
+    <div
+      class="d-flex flex-row justify-content-around align-items-center border border-danger"
+    >
+      <div class="p-5">
+        <img
+          src="./study1.jpg"
+          class="img-fluid w-75 rounded mx-left d-block border border-danger"
+          alt="..."
+        />
+      </div>
+      <div class="p-5">
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Distinctio
+          officia temporibus dolorem. Quaerat rem suscipit in veniam,
+          perspiciatis magni! Totam facere eius quia quod aliquid id, pariatur
+          magnam beatae rem. Lorem ipsum dolor sit amet consectetur adipisicing
+          elit. Fuga iste excepturi distinctio perferendis reprehenderit
+          obcaecati! Odio quasi, adipisci expedita quos ullam modi doloribus
+          harum, sint totam ipsa corrupti qui assumenda.
+        </p>
+      </div>
+    </div>
+
+    <div class="container mt-5">
+      <div class="row g-3">
+        <!-- CARD TEMPLATE (Repeated 8 Times) -->
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/in.png"
+              class="card-img-top country-img"
+              alt="India"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">India</h5>
+              <p class="card-text">
+                Land of culture & diversity. Home of the Taj Mahal.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/us.png"
+              class="card-img-top country-img"
+              alt="USA"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">USA</h5>
+              <p class="card-text">
+                World’s largest economy and home of Hollywood.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/jp.png"
+              class="card-img-top country-img"
+              alt="Japan"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Japan</h5>
+              <p class="card-text">
+                Known for tech innovation, temples & anime.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/fr.png"
+              class="card-img-top country-img"
+              alt="France"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">France</h5>
+              <p class="card-text">
+                Famous for the Eiffel Tower and world-class cuisine.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/br.png"
+              class="card-img-top country-img"
+              alt="Brazil"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Brazil</h5>
+              <p class="card-text">
+                Known for football, the Amazon rainforest & Rio carnival.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/au.png"
+              class="card-img-top country-img"
+              alt="Australia"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Australia</h5>
+              <p class="card-text">
+                Home to beaches, wildlife and the Sydney Opera House.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/ca.png"
+              class="card-img-top country-img"
+              alt="Canada"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Canada</h5>
+              <p class="card-text">
+                A peaceful country known for Niagara Falls & nature.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm h-100 d-flex flex-column border border-info">
+            <img
+              src="https://flagcdn.com/w640/it.png"
+              class="card-img-top country-img"
+              alt="Italy"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Italy</h5>
+              <p class="card-text">
+                Famous for pizza, Colosseum & rich cultural history.
+              </p>
+              <a href="#" class="btn btn-info mt-auto">Know More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-start fs-2 p-3" id="course">Courses</p>
+
+    <div class="container py-4">
+      <div class="row g-4">
+        <!-- CSE -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/907/907717.png"
+              class="card-img-top mx-auto"
+              style="width: 100px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Computer Science (CSE)</h5>
+              <p class="card-text">
+                Focuses on programming, software development, AI & cyber
+                security.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ECE -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/1048/1048949.png"
+              class="card-img-top mx-auto"
+              style="width: 100px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Electronics & Communication (ECE)</h5>
+              <p class="card-text">
+                Focuses on communication systems, VLSI, circuits & embedded
+                design.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mechanical -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/3103/3103486.png"
+              class="card-img-top mx-auto"
+              style="width: 100px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Mechanical Engineering</h5>
+              <p class="card-text">
+                Focuses on machines, thermodynamics, manufacturing & automotive.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- IT -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/906/906324.png"
+              class="card-img-top mx-auto"
+              style="width: 100px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Information Technology (IT)</h5>
+              <p class="card-text">
+                Focuses on information systems, networks, databases & cloud
+                tech.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Civil -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/1234/1234194.png"
+              class="card-img-top mx-auto"
+              style="width: 100px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Civil Engineering</h5>
+              <p class="card-text">
+                Focuses on construction, structural design & environmental
+                engineering.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI & DS -->
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/4712/4712102.png"
+              class="card-img-top mx-auto"
+              style="width: 100px"
+            />
+            <div class="card-body">
+              <h5 class="card-title">AI & Data Science</h5>
+              <p class="card-text">
+                Focuses on machine learning, big data, analytics & neural
+                networks.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-4">
+      <div id="map"></div>
+    </div>
+
+    <p class="text-start fs-2 p-3" id="contact">Contact Us</p>
+
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-12">
+          <div class="card shadow p-4">
+            <form>
+              <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Email address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="name@example.com"
+                  required
+                />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  rows="4"
+                  placeholder="Type your message..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-info w-100">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+      var map = L.map("map").setView([20, 0], 2);
+
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 18,
+        attribution: "&copy; OpenStreetMap contributors",
+      }).addTo(map);
+
+      // Country coordinates
+      const countries = [
+        { name: "India", lat: 20.5937, lng: 78.9629 },
+        { name: "USA", lat: 37.0902, lng: -95.7129 },
+        { name: "Japan", lat: 36.2048, lng: 138.2529 },
+        { name: "France", lat: 46.2276, lng: 2.2137 },
+        { name: "Brazil", lat: -14.235, lng: -51.9253 },
+        { name: "Australia", lat: -25.2744, lng: 133.7751 },
+        { name: "Canada", lat: 56.1304, lng: -106.3468 },
+        { name: "Italy", lat: 41.8719, lng: 12.5674 },
+      ];
+
+      // Add markers
+      countries.forEach((c) => {
+        L.marker([c.lat, c.lng]).addTo(map).bindPopup(`<b>${c.name}</b>`);
+      });
+    </script>
+
+    <footer class="text-white mt-5 pt-4 pb-3" style="background-color: orange;">
+      <div class="container text-center">
+        <!-- Navigation links -->
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+          <li class="nav-item">
+            <a href="#home" class="nav-link px-3 text-white">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link px-3 text-white">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#cc" class="nav-link px-3 text-white">Countries</a>
+          </li>
+          <li class="nav-item">
+            <a href="#course" class="nav-link px-3 text-white">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link px-3 text-white">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Copyright -->
+        <p class="text-center mb-0">© 2025 Website, Inc</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
